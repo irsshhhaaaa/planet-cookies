@@ -1,0 +1,1 @@
+(()=>{const button=document.querySelector('.planet-motion-toggle'),visual=document.querySelector('.planet-visual');button.addEventListener('click',()=>{const paused=visual.classList.toggle('paused');button.setAttribute('aria-pressed',String(paused));button.textContent=paused?'Resume planet motion':'Pause planet motion'});})();
